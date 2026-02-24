@@ -52,11 +52,6 @@ This is a helpdesk backend system built with NestJS, TypeORM, and MySQL.
    ```
    Or run the provided script `db-seed.sql` in your MySQL management tool.
 
-## API Documentation
-The API is documented via Swagger UI. Once the app is running, open your browser and navigate to:
-[http://localhost:3000/docs](http://localhost:3000/docs)
-
-From there, you can explore the endpoints, view schemas, and authenticate via a JWT token.
 
 ## Roles & Access Control
 - **MANAGER**: Can manage users, view all tickets, assign tickets, delete tickets, update statuses, act on any comments.
